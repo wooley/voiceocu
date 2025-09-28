@@ -1,0 +1,48 @@
+
+.sound-list {
+  background: transparent;
+}
+
+.sound-list h2 {
+  margin: 0 0 1.5rem;
+  font-size: 1rem;
+  font-weight: 500;
+  color: #cbd5e1;
+}
+
+.sounds-grid {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.sounds-grid.search-mode {
+  gap: 1rem;
+}
+
+.sounds-grid > div {
+  cursor: pointer;
+}
+
+.no-sounds {
+  text-align: center;
+  margin: 1rem 0;
+  opacity: 0.8;
+  font-style: italic;
+  color: #9aa4b2;
+}
+
+@media (min-width: 600px) {
+  .sounds-grid {
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .sound-list {
+    padding: 1rem;
+  }
+
+  .sound-list h2 {
+    font-size: 1.3rem;
+  }
+}

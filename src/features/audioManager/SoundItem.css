@@ -1,0 +1,116 @@
+
+.sound-item {
+  background: #161a20;
+  border-radius: 10px;
+  padding: 0.75rem;
+  border: 1px solid #262b34;
+  transition: all 0.2s ease;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.sound-item:hover {
+  background: #151920;
+  border-color: #2e3440;
+}
+
+.sound-info {
+  flex-grow: 1;
+}
+
+.sound-name {
+  margin: 0 0 0.25rem;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #e2e8f0;
+  word-break: break-all;
+}
+
+.sound-filename {
+  margin: 0 0 0.25rem;
+  font-size: 0.85rem;
+  opacity: 0.7;
+  color: #9aa4b2;
+  word-break: break-all;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.reload-hint {
+  margin: 0;
+  font-size: 0.8rem;
+  color: #ffd700;
+  opacity: 0.9;
+  font-style: italic;
+}
+
+.sound-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  justify-content: flex-end;
+}
+
+/* per-card player styles removed */
+
+.loading-spinner {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-radius: 50%;
+  border-top: 2px solid #fff;
+  animation: spin 1s linear infinite;
+  margin-right: 0.25rem;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* per-card volume removed */
+
+/* per-card volume removed */
+
+/* per-card volume removed */
+
+/* per-card volume removed */
+
+/* per-card volume removed */
+
+/* per-card volume removed */
+
+/* per-card volume removed */
+
+.remove-btn {
+  padding: 0.5rem 0.75rem;
+  background: rgba(239, 68, 68, 0.15);
+  color: #ef4444;
+  border: 1px solid rgba(239, 68, 68, 0.25);
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: all 0.2s;
+}
+
+.remove-btn:hover { background: rgba(239, 68, 68, 0.25); }
+
+@media (max-width: 480px) {
+  .sound-controls {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  /* per-card volume removed */
+
+  .remove-btn {
+    width: 100%;
+  }
+
+  .reload-hint {
+    font-size: 0.75rem;
+  }
+}
